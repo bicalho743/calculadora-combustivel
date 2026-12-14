@@ -28,7 +28,7 @@ export function SobreScreen() {
           },
           {
             title: 'Desenvolvedor',
-            text: 'Desenvolvido pela Coruja Labs.\ncontato: corujalabs@gmail.com',
+            text: 'Desenvolvido pela Coruja Labs.\ncontato: candeiatec.app@gmail.com',
           },
         ].map(card => (
           <View key={card.title} style={styles.card}>
